@@ -141,14 +141,16 @@ footer{border-top:1px solid var(--line);padding:20px 0;text-align:center;color:#
 }
 
 .member-photo.zoomed {
-  width: 110px !important;
-  height: 110px !important;
-  max-width: 110px !important;
-  min-width: 110px !important;
-  flex: 0 0 110px !important;
-  border-radius: 12px !important;
+  width: 180px !important;
+  height: 180px !important;
+  min-width: 180px !important;
+  max-width: 180px !important;
+  flex: 0 0 180px !important;
+  border-radius: 14px !important;
+  object-fit: contain !important;
   cursor: zoom-out;
   position: relative;
   z-index: 100;
-  object-fit: contain;
+  background: white;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.25);
 }
