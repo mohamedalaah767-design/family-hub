@@ -134,3 +134,21 @@ footer{border-top:1px solid var(--line);padding:20px 0;text-align:center;color:#
   position: relative;
   z-index: 20;
 }
+/* تكبير الصورة عند الضغط */
+.member-photo {
+  cursor: zoom-in;
+  transition: all 0.3s ease;
+}
+
+.member-photo.zoomed {
+  width: 150px !important;
+  height: 150px !important;
+  max-width: 150px !important;
+  min-width: 150px !important;
+  flex: 0 0 150px !important;
+  border-radius: 12px !important;
+  cursor: zoom-out;
+  position: relative;
+  z-index: 100;
+  object-fit: contain;
+}
