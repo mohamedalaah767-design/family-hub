@@ -210,7 +210,11 @@ async function loadMembers() {
       </article>
     `;
   }).join("");
-
+grid.querySelectorAll(".member-photo").forEach(photo => {
+  photo.addEventListener("click", () => {
+    photo.classList.toggle("zoomed");
+  });
+});
   grid.querySelectorAll("[data-edit]").forEach(btn => {
     btn.addEventListener("click", () => {
       const member = members.find(x => x.id === btn.dataset.edit);
