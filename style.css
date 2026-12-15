@@ -141,11 +141,11 @@ footer{border-top:1px solid var(--line);padding:20px 0;text-align:center;color:#
 }
 
 .member-photo.zoomed {
-  width: 150px !important;
-  height: 150px !important;
-  max-width: 150px !important;
-  min-width: 150px !important;
-  flex: 0 0 150px !important;
+  width: 110px !important;
+  height: 110px !important;
+  max-width: 110px !important;
+  min-width: 110px !important;
+  flex: 0 0 110px !important;
   border-radius: 12px !important;
   cursor: zoom-out;
   position: relative;
