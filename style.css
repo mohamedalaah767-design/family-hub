@@ -48,13 +48,16 @@ footer{border-top:1px solid var(--line);padding:20px 0;text-align:center;color:#
 
 /* صورة الفرد بجانب اسمه */
 .member-photo {
-  width: 58px;
-  height: 58px;
-  min-width: 58px;
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  max-width: 42px;
+  flex-shrink: 0;
   border-radius: 50%;
   object-fit: cover;
   border: 2px solid #e3eaf1;
   background: #eef4fa;
+  display: block;
 }
 
 .member-head .avatar {
