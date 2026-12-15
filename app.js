@@ -209,10 +209,22 @@ async function loadMembers() {
         ${actions}
       </article>
     `;
-  }).join("");
-grid.querySelectorAll(".member-photo").forEach(photo => {
+ grid.querySelectorAll(".member-photo").forEach(photo => {
   photo.addEventListener("click", () => {
-    photo.classList.toggle("zoomed");
+    const overlay = document.createElement("div");
+    overlay.className = "photo-lightbox";
+
+    const largeImage = document.createElement("img");
+    largeImage.src = photo.src;
+    largeImage.alt = photo.alt;
+
+    overlay.appendChild(largeImage);
+
+    overlay.addEventListener("click", () => {
+      overlay.remove();
+    });
+
+    document.body.appendChild(overlay);
   });
 });
   grid.querySelectorAll("[data-edit]").forEach(btn => {
