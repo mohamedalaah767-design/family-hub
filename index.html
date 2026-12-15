@@ -18,8 +18,14 @@
       <a class="brand" href="#"><span class="brand-mark">FH</span><span><b>Family Hub</b><small>مساحة العائلة</small></span></a>
       <div class="top-actions"><span class="status-dot"></span><span id="connectionLabel">غير متصل</span><button id="logoutBtn" class="btn btn-ghost hidden">تسجيل الخروج</button></div>
     </header>
-
     <main>
+      <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+      <section class="daily-remembrance">
+        <h3>صلّوا على النبي ﷺ</h3>
+        <p>اللهم صلِّ وسلم وبارك على سيدنا محمد.</p>
+        <p>سبحان الله وبحمده، سبحان الله العظيم.</p>
+        <p>أستغفر الله العظيم وأتوب إليه.</p>
+      </section>
       <section id="loginView" class="login-layout">
         <div class="intro">
           <span class="eyebrow">أهلاً بيكم في مساحتكم العائلية</span>
@@ -36,9 +42,8 @@
           <small class="hint">الحسابات تُنشأ وتُعتمد من مدير العائلة.</small>
         </form>
       </section>
-
       <section id="dashboardView" class="hidden">
-        <div class="welcome-row"><div><span class="eyebrow">لوحة العائلة</span><h1>أهلاً بيك 👋</h1><p class="muted">هنا تقدر تتابع بيانات أفراد العائلة.</p></div><span id="roleBadge" class="role-badge">عضو</span></div>
+        <div class="welcome-row"><div><span class="eyebrow">لوحة العائلة</span><h1>أهلاً بيك، أتمنى تكون بخير 🌷</h1><p class="muted">هنا تقدر تتابع بيانات أفراد العائلة.</p></div><span id="roleBadge" class="role-badge">عضو</span></div>
         <div class="stats-grid">
           <article class="stat-card"><span class="stat-icon">♙</span><div><small>أفراد العائلة</small><strong id="memberCount">0</strong></div></article>
           <article class="stat-card"><span class="stat-icon">⌘</span><div><small>صلاحية الحساب</small><strong id="roleText">مشاهد</strong></div></article>
@@ -53,6 +58,13 @@
             <label>الطول (سم)<input id="height" type="number" min="0" max="300" step="0.1"></label>
             <label>الوزن (كجم)<input id="weight" type="number" min="0" max="500" step="0.1"></label>
             <label>المرحلة الدراسية<input id="schoolYear" maxlength="100" placeholder="مثال: الصف الثالث الإعدادي"></label>
+            <label>فصيلة الدم<select id="bloodType">
+              <option value="">غير محددة</option><option value="A+">A+</option><option value="A-">A-</option>
+              <option value="B+">B+</option><option value="B-">B-</option><option value="AB+">AB+</option>
+              <option value="AB-">AB-</option><option value="O+">O+</option><option value="O-">O-</option>
+            </select></label>
+            <label>الهواية المفضلة<input id="hobby" maxlength="120" placeholder="مثال: القراءة أو كرة القدم"></label>
+            <label>الأكلة المفضلة<input id="favoriteFood" maxlength="120" placeholder="مثال: المكرونة"></label>
             <label class="wide">ملاحظات<textarea id="notes" rows="3" placeholder="معلومات إضافية اختيارية"></textarea></label>
             <div class="form-actions wide"><button class="btn btn-primary" type="submit">حفظ البيانات</button><button id="cancelFormBtn" class="btn btn-ghost" type="button">إلغاء</button></div>
           </form>
@@ -61,7 +73,7 @@
         <div id="membersGrid" class="members-grid"><div class="empty-state">جاري تحميل البيانات...</div></div>
       </section>
     </main>
-    <footer>Family Hub <span>•</span> مساحة عائلية خاصة</footer>
+    <footer>Family Hub <span>•</span> مساحة عائلية خاصة<p>المهندس محمد في خدمتكم دائماً</p></footer>
   </div>
 </body>
 </html>
