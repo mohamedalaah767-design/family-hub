@@ -36,12 +36,14 @@ footer{border-top:1px solid var(--line);padding:20px 0;text-align:center;color:#
 }
 
 .photo-preview {
-  width: 100px;
-  height: 100px;
+  width: 65px;
+  height: 65px;
+  min-width: 65px;
   object-fit: cover;
   border-radius: 50%;
-  border: 3px solid #e3eaf1;
-  margin-top: 8px;
+  border: 2px solid #e3eaf1;
+  margin-top: 5px;
+  display: block;
 }
 
 /* صورة الفرد بجانب اسمه */
