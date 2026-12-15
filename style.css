@@ -97,3 +97,29 @@ footer{border-top:1px solid var(--line);padding:20px 0;text-align:center;color:#
   min-width: 45px;
   flex: 0 0 45px;
 }
+/* ضبط صورة وبيانات كل فرد */
+.member-card {
+  overflow: hidden;
+  min-width: 0;
+}
+
+.member-head {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  position: relative;
+}
+
+.member-head .member-photo {
+  width: 45px !important;
+  height: 45px !important;
+  min-width: 45px !important;
+  max-width: 45px !important;
+  flex: 0 0 45px !important;
+  object-fit: cover !important;
+  border-radius: 50% !important;
+}
+
+.member-head h3 {
+  margin: 0 0 5px;
+}
