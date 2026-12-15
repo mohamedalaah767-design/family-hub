@@ -140,17 +140,17 @@ footer{border-top:1px solid var(--line);padding:20px 0;text-align:center;color:#
   transition: all 0.3s ease;
 }
 
-.member-photo.zoomed {
-  width: 180px !important;
-  height: 180px !important;
-  min-width: 180px !important;
-  max-width: 180px !important;
-  flex: 0 0 180px !important;
-  border-radius: 14px !important;
+.member-head .member-photo.zoomed {
+  width: 220px !important;
+  height: 220px !important;
+  min-width: 220px !important;
+  max-width: 220px !important;
+  flex: 0 0 220px !important;
+  border-radius: 15px !important;
   object-fit: contain !important;
   cursor: zoom-out;
   position: relative;
-  z-index: 100;
+  z-index: 9999;
   background: white;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
 }
