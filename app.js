@@ -208,8 +208,10 @@ async function loadMembers() {
 
         ${actions}
       </article>
-    `;
- grid.querySelectorAll(".member-photo").forEach(photo => {
+       `;
+  }).join("");
+
+  grid.querySelectorAll(".member-photo").forEach(photo => {
   photo.addEventListener("click", () => {
     const overlay = document.createElement("div");
     overlay.className = "photo-lightbox";
